@@ -18,3 +18,8 @@ DefinitelyTyped is the most popular repository of Declaration Files for many man
 * [`graphql-subscriptions`](https://github.com/apollographql/graphql-subscriptions)/[`subscriptions-transport-ws`](https://github.com/apollographql/subscriptions-transport-ws): GraphQL subscriptions server
 * [`graphql.js`](https://github.com/graphql/graphql-js)/[`graphql-tools`](https://github.com/apollographql/graphql-tools): GraphQL engine & schema helpers
 * [`graphql-playground`](https://github.com/graphcool/graphql-playground): Interactive GraphQL IDE
+
+### Middleware
+* [helmet](https://github.com/helmetjs/helmet) - Help secure Express apps with various HTTP headers
+* [cors](https://www.npmjs.com/package/cors)
+* [morgan](https://github.com/expressjs/morgan) - HTTP request logger middleware for node.js
