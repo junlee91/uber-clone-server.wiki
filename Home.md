@@ -12,8 +12,7 @@ DefinitelyTyped is the most popular repository of Declaration Files for many man
 * [DefinitelyTyped](https://github.com/DefinitelyTyped/DefinitelyTyped)
 
 ### [GraphQL-yoga](https://github.com/prismagraphql/graphql-yoga)
-GraphQL-Yoga is similar to create-react-app for graphql projects. 
-`graphql-yoga` is based on the following libraries & tools:
+`graphql-yoga` is similar to create-react-app for graphql projects and based on the following libraries & tools:
 
 * [`express`](https://github.com/expressjs/express)/[`apollo-server`](https://github.com/apollographql/apollo-server): Performant, extensible web server framework
 * [`graphql-subscriptions`](https://github.com/apollographql/graphql-subscriptions)/[`subscriptions-transport-ws`](https://github.com/apollographql/subscriptions-transport-ws): GraphQL subscriptions server
