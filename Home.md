@@ -2,7 +2,7 @@
 
 This is a development note for this project. All files and packages I used will be documented in here with short descriptions. Follow the links for more information. 
 
-### Configuration for TS files 
+### Configuration and linting for TS files 
 * [tsconfig.json](https://www.typescriptlang.org/docs/handbook/tsconfig-json.html)
 * [tslint.json](https://github.com/Microsoft/TypeScript/blob/master/tslint.json)
 
