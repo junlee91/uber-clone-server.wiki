@@ -23,3 +23,30 @@ DefinitelyTyped is the most popular repository of Declaration Files for many man
 * [helmet](https://github.com/helmetjs/helmet) - Help secure Express apps with various HTTP headers
 * [cors](https://www.npmjs.com/package/cors)
 * [morgan](https://github.com/expressjs/morgan) - HTTP request logger middleware for node.js
+
+
+## Resolvers
+### User Authentication
+- [ ] Sign In / Sign Up with Facebook
+- [ ] Sign In with Email
+- [ ] Start Phone number verification
+- [ ] Complete phone number verification
+- [ ] Sign up with Email 
+
+### App
+- [ ] Get My Profile
+- [ ] Update My Profile
+- [ ] Toggle driving mode
+- [ ] Report location / Orientation
+- [ ] Add Place
+- [ ] Edit Place
+- [ ] Delete Place
+- [ ] See nearby Drivers
+- [ ] Subscribe to nearby Drivers
+- [ ] Request a Ride
+- [ ] Get nearby Rides
+- [ ] Subscribe to nearby Ride requests
+- [ ] Subscribe to Ride status 
+- [ ] Get chat room Messages
+- [ ] Subscribe to Chat room Messages
+- [ ] Send a Chat Message
