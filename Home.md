@@ -27,13 +27,15 @@ DefinitelyTyped is the most popular repository of Declaration Files for many man
 
 ## Resolvers
 ### Public Resolvers:
-- [ ] Sign In / Sign Up with Facebook
+- [x] Sign In / Sign Up with Facebook
 - [ ] Sign In with Email
 - [ ] Start Phone number verification
 - [ ] Complete phone number verification
 - [ ] Sign up with Email 
 ---
 ### Private Resolvers:
+- [ ] Generate JWT
+- [ ] Verify JWT
 - [ ] Verify Email
 - [ ] Get My Profile
 - [ ] Update My Profile
