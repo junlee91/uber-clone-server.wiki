@@ -26,14 +26,15 @@ DefinitelyTyped is the most popular repository of Declaration Files for many man
 
 
 ## Resolvers
-### User Authentication
+### Public Resolvers:
 - [ ] Sign In / Sign Up with Facebook
 - [ ] Sign In with Email
 - [ ] Start Phone number verification
 - [ ] Complete phone number verification
 - [ ] Sign up with Email 
-
-### App
+---
+### Private Resolvers:
+- [ ] Verify Email
 - [ ] Get My Profile
 - [ ] Update My Profile
 - [ ] Toggle driving mode
@@ -50,3 +51,6 @@ DefinitelyTyped is the most popular repository of Declaration Files for many man
 - [ ] Get chat room Messages
 - [ ] Subscribe to Chat room Messages
 - [ ] Send a Chat Message
+---
+- [ ] Get Ride history
+- [ ] See Ride detail
