@@ -28,8 +28,8 @@ DefinitelyTyped is the most popular repository of Declaration Files for many man
 ## Resolvers
 ### Public Resolvers:
 - [x] Sign In / Sign Up with Facebook
-- [ ] Sign In with Email
-- [ ] Start Phone number verification
+- [x] Sign In with Email
+- [x] Start Phone number verification
 - [ ] Complete phone number verification
 - [ ] Sign up with Email 
 ---
