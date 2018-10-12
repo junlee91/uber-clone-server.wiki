@@ -30,14 +30,14 @@ DefinitelyTyped is the most popular repository of Declaration Files for many man
 - [x] Sign In / Sign Up with Facebook
 - [x] Sign In with Email
 - [x] Start Phone number verification
-- [ ] Complete phone number verification
-- [ ] Sign up with Email 
+- [x] Complete phone number verification
+- [x] Sign up with Email 
 ---
 ### Private Resolvers:
-- [ ] Generate JWT
-- [ ] Verify JWT
+- [x] Generate JWT
+- [x] Verify JWT
 - [ ] Verify Email
-- [ ] Get My Profile
+- [x] Get My Profile
 - [ ] Update My Profile
 - [ ] Toggle driving mode
 - [ ] Report location / Orientation
