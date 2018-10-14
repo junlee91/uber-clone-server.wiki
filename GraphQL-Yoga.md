@@ -31,3 +31,8 @@ Example graphql api file structure
 |           +-- sayHello.graphql
 |           +-- sayHello.resolvers.ts
 ```
+
+### Merge schemas
+`merge-graphql-schemas`: Combine schemas and types in all folders and merge into one
+
+[`schema.ts`](https://github.com/junlee91/uber/blob/master/src/schema.ts)
