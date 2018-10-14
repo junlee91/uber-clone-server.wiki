@@ -36,3 +36,15 @@ Example graphql api file structure
 `merge-graphql-schemas`: Combine schemas and types in all folders and merge into one
 
 [`schema.ts`](https://github.com/junlee91/uber/blob/master/src/schema.ts)
+
+### graphql to TypeScript
+Installation: `yarn add graphql-to-typescript gql-merge --dev`
+
+```
+"scripts": {
+  pretypes - automagically run before running 'types'
+  types - copy all graphql files and convert to typescript definition, takes only one argument
+}
+```
+[`package.json`](https://github.com/junlee91/uber/blob/master/package.json)
+
