@@ -2,7 +2,7 @@
 
 This is a development note for this project. All files and packages I used will be documented in here with short descriptions. Follow the links for more information. 
 
-## Resolvers
+## Plans
 ### Public Resolvers:
 - [x] Sign In / Sign Up with Facebook
 - [x] Sign In with Email
@@ -10,11 +10,15 @@ This is a development note for this project. All files and packages I used will 
 - [x] Complete phone number verification
 - [x] Sign up with Email 
 ---
-### Private Resolvers:
+
+### Authentication:
 - [x] Generate JWT
 - [x] Verify JWT
-- [ ] Verify Email
+
+### Private Resolvers:
 - [x] Get My Profile
+- [ ] Request Email Verification
+- [ ] Complete Email Verification
 - [ ] Update My Profile
 - [ ] Toggle driving mode
 - [ ] Report location / Orientation
