@@ -17,7 +17,7 @@ This is a development note for this project. All files and packages I used will 
 
 ### Private Resolvers:
 - [x] Get My Profile
-- [ ] Request Email Verification
+- [ ] Request Email Verification ⛏
 - [ ] Complete Email Verification
 - [ ] Update My Profile
 - [ ] Toggle driving mode
