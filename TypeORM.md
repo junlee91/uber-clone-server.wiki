@@ -22,3 +22,26 @@ export class User extends BaseEntity {
 
 }
 ```
+
+### Connect app to database
+```
+{
+   "type": "mysql",
+   "host": "localhost",
+   "port": 5432,
+   "username": "test",
+   "password": "test",
+   "database": "test",          // database name
+   "synchronize": true,
+   "logging": false,
+   "entities": [
+      "src/entity/**/*.ts"      // folder where models are in
+   ],
+   "migrations": [
+      "src/migration/**/*.ts"
+   ],
+   "subscribers": [
+      "src/subscriber/**/*.ts"
+   ]
+}
+```
