@@ -26,21 +26,21 @@ export class User extends BaseEntity {
 ### Connect app to database
 ```
 {
-   "type": "mysql",
-   "host": "localhost",
+   "type": "mysql",             // postgres
+   "host": "localhost",         // process.env.DB_ENDPOINT (server & localhost)
    "port": 5432,
-   "username": "test",
-   "password": "test",
+   "username": "test",          // process.env.DB_USERNAME
+   "password": "test",          // process.env.DB_PASSWORD
    "database": "test",          // database name
    "synchronize": true,
-   "logging": false,
+   "logging": true,
    "entities": [
       "src/entity/**/*.ts"      // folder where models are in
    ],
-   "migrations": [
+   "migrations": [              // not used in this project
       "src/migration/**/*.ts"
    ],
-   "subscribers": [
+   "subscribers": [             // not used in this project
       "src/subscriber/**/*.ts"
    ]
 }
