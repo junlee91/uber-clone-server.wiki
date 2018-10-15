@@ -23,7 +23,8 @@ export class User extends BaseEntity {
 }
 ```
 
-### Connect app to database
+### Connect app to database 
+#### `connectionOptions.json`
 ```
 {
    "type": "mysql",             // postgres
@@ -44,4 +45,11 @@ export class User extends BaseEntity {
       "src/subscriber/**/*.ts"
    ]
 }
+```
+
+#### Create connection with database then start the app
+```
+createConnection(connectionOptions).then(() => {
+  app.start(appOptions, handleAppStart);
+})
 ```
