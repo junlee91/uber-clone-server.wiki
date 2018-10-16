@@ -17,10 +17,10 @@ This is a development note for this project. All files and packages I used will 
 
 ### Private Resolvers:
 - [x] Get My Profile
-- [ ] Request Email Verification ⛏
-- [ ] Complete Email Verification
+- [x] Request Email Verification 
+- [x] Complete Email Verification
 - [ ] Update My Profile
-- [ ] Toggle driving mode
+- [ ] Toggle driving mode ⛏
 - [ ] Report location / Orientation
 - [ ] Add Place
 - [ ] Edit Place
