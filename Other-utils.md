@@ -18,3 +18,8 @@ Use `typeorm` decorator, encrypt password before inserting or updating the datab
 ```
 
 ## Verify Password
+```
+public comparePassword(password: string) : Promise<boolean> {
+  return bcrypt.compare(password, this.password);
+}
+```
