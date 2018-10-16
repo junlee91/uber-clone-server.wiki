@@ -53,3 +53,24 @@ createConnection(connectionOptions).then(() => {
   app.start(appOptions, handleAppStart);
 })
 ```
+
+### Decorator
+```
+@Entity
+
+@PrimaryGeneratedColumn
+
+@Column({ type: "text/boolean/double precision", nullable: true/false , default: ""})
+
+@ManyToOne
+
+@OneToMany
+
+@CreateDateColumn
+
+@UpdateDateColumn
+
+@BeforeInsert
+
+@BeforeUpdate
+```
