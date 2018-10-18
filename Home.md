@@ -19,12 +19,12 @@ This is a development note for this project. All files and packages I used will 
 - [x] Get My Profile
 - [x] Request Email Verification 
 - [x] Complete Email Verification
-- [ ] Update My Profile
-- [ ] Toggle driving mode ⛏
-- [ ] Report location / Orientation
-- [ ] Add Place
-- [ ] Edit Place
-- [ ] Delete Place
+- [x] Update My Profile
+- [x] Toggle driving mode 
+- [x] Report location / Orientation
+- [ ] Add Place ⛏
+- [ ] Edit Place ⛏
+- [ ] Delete Place ⛏
 - [ ] See nearby Drivers
 - [ ] Subscribe to nearby Drivers
 - [ ] Request a Ride
