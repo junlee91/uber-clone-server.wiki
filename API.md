@@ -10,3 +10,18 @@ type Verification {
   updatedAt: String
 }
 ```
+**Entity**: [Verification](https://github.com/junlee91/uber/blob/master/src/entities/Verification.ts)
+
+### Creating Key
+```
+@BeforeInsert()
+  createKey(): void {
+    if (this.target === PHONE) {
+      this.key = Math.floor(Math.random() * 100000).toString();
+    } else if (this.target === EMAIL) {
+      this.key = Math.random()
+        .toString(36)
+        .substr(2);
+    }
+  }
+```
