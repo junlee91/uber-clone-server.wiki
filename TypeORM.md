@@ -74,3 +74,22 @@ createConnection(connectionOptions).then(() => {
 
 @BeforeUpdate
 ```
+
+### Model Relationship
+**A chat has many messages and many users**
+```
+@OneToMany(type => Message, message => message.chat)
+messages: Message[];
+
+@OneToMany(type => User, user => user.chat)
+participants: User[];
+```
+
+**Messages have one chat and one user**
+```
+@ManyToOne(type => Chat, chat => chat.messages)
+chat: Chat;
+
+@ManyToOne(type => User, user => user.messages)
+user: User;
+```
