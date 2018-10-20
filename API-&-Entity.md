@@ -25,3 +25,22 @@ type Verification {
     }
   }
 ```
+
+# Entity Relationship 
+## Message
+```
+type Message {
+  id: Int!
+  text: String!
+  chat: Chat!
+  user: User!
+}
+```
+## Chat
+```
+type Chat {
+  id: Int!
+  messages: [Message]!
+  participants: [User]!
+}
+```
