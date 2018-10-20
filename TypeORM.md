@@ -76,18 +76,18 @@ createConnection(connectionOptions).then(() => {
 ```
 
 ### Model Relationship
-**A chat has many messages and many users**
+**A `Chat` has many messages and many users**
 ```
 @OneToMany(type => Message, message => message.chat)
-messages: Message[];
+messages: Message[];    // referenced by Message
 
 @OneToMany(type => User, user => user.chat)
 participants: User[];
 ```
 
-**Messages have one chat and one user**
+**`Messages` have one chat and one user**
 ```
-@ManyToOne(type => Chat, chat => chat.messages)
+@ManyToOne(type => Chat, chat => chat.messages)  // referencing messages in Chat
 chat: Chat;
 
 @ManyToOne(type => User, user => user.messages)
