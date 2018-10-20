@@ -26,7 +26,6 @@ type Verification {
   }
 ```
 
-# Entity Relationship 
 ## Message
 ```
 type Message {
@@ -34,6 +33,8 @@ type Message {
   text: String!
   chat: Chat!
   user: User!
+  createdAt: String!
+  updatedAt: String
 }
 ```
 ## Chat
@@ -42,5 +43,7 @@ type Chat {
   id: Int!
   messages: [Message]!
   participants: [User]!
+  createdAt: String!
+  updatedAt: String
 }
 ```
