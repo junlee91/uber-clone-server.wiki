@@ -22,9 +22,10 @@ This is a development note for this project. All files and packages I used will 
 - [x] Update My Profile
 - [x] Toggle driving mode 
 - [x] Report location / Orientation
-- [ ] Add Place ⛏
-- [ ] Edit Place ⛏
-- [ ] Delete Place ⛏
+- [x] Add Place
+- [x] Edit Place
+- [x] Delete Place 
+- [ ] Get My Place ⛏
 - [ ] See nearby Drivers
 - [ ] Subscribe to nearby Drivers
 - [ ] Request a Ride
