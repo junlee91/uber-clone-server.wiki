@@ -25,11 +25,11 @@ This is a development note for this project. All files and packages I used will 
 - [x] Add Place
 - [x] Edit Place
 - [x] Delete Place 
-- [ ] Get My Place ⛏
-- [ ] See nearby Drivers
-- [ ] Subscribe to nearby Drivers
-- [ ] Request a Ride
-- [ ] Get nearby Rides
+- [x] Get My Place 
+- [x] See nearby Drivers
+- [x] Subscribe to nearby Drivers
+- [ ] Request a Ride ⛏
+- [ ] Get nearby Rides ⛏
 - [ ] Subscribe to nearby Ride requests
 - [ ] Subscribe to Ride status 
 - [ ] Get chat room Messages
