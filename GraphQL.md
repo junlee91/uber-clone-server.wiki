@@ -48,3 +48,10 @@ Installation: `yarn add graphql-to-typescript gql-merge --dev`
 ```
 [`package.json`](https://github.com/junlee91/uber/blob/master/package.json)
 
+### Mutation
+Mutation modifies the state
+```
+type Mutation {
+   name: (params)
+}
+```
