@@ -28,10 +28,11 @@ This is a development note for this project. All files and packages I used will 
 - [x] Get My Place 
 - [x] See nearby Drivers
 - [x] Subscribe to nearby Drivers
-- [ ] Request a Ride ⛏
-- [ ] Get nearby Rides ⛏
-- [ ] Subscribe to nearby Ride requests
-- [ ] Subscribe to Ride status 
+- [x] Request a Ride
+- [x] Get nearby Rides
+- [x] Subscribe to nearby Ride requests
+- [ ] Update Ride status ⛏
+- [ ] Subscribe to Ride status ⛏
 - [ ] Get chat room Messages
 - [ ] Subscribe to Chat room Messages
 - [ ] Send a Chat Message
