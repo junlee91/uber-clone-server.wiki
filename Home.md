@@ -31,11 +31,13 @@ This is a development note for this project. All files and packages I used will 
 - [x] Request a Ride
 - [x] Get nearby Rides
 - [x] Subscribe to nearby Ride requests
-- [ ] Update Ride status ⛏
-- [ ] Subscribe to Ride status ⛏
-- [ ] Get chat room Messages
-- [ ] Subscribe to Chat room Messages
-- [ ] Send a Chat Message
+- [x] Update Ride Status
+- [x] Get Ride
+- [x] Subscribe to Ride Status
+- [x] Create a Chat Room
+- [x] Get Chat Room Messages
+- [x] Send a Chat Message
+- [x] Subscribe to Chat Room Messages
 ---
 - [ ] Get Ride history
 - [ ] See Ride detail
