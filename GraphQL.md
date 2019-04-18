@@ -1,5 +1,3 @@
-**Follow [GraphQL Note](https://github.com/junlee91/movieql/wiki) to see more notes.**
-
 ## GraphQL-Yoga
 [`graphql-yoga`](https://github.com/prismagraphql/graphql-yoga) is similar to [`create-react-app`](https://github.com/facebook/create-react-app) for graphql projects and it based on the following libraries & tools:
 
